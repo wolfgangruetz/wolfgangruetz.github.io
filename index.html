@@ -48,6 +48,13 @@
   .books li a{color:var(--parchment);text-decoration:none}
   .books li a:hover{color:var(--gold)}
   .books li span{display:block;color:var(--muted);font-size:.9rem;font-style:italic}
+  .dossier{position:relative;margin-top:44px;padding:38px 40px;background:linear-gradient(135deg,#2a2233,#1d1a25 60%);border:1px solid var(--gold);box-shadow:0 0 0 6px var(--ink),0 0 0 7px rgba(201,164,92,.35);display:grid;grid-template-columns:1fr auto;gap:30px;align-items:center;overflow:hidden}
+  .dossier .kicker{text-align:left}
+  .dossier h3{font-weight:normal;font-size:1.9rem;margin:6px 0 10px;letter-spacing:.02em}
+  .dossier p{color:var(--muted);max-width:560px}
+  .dossier .btn{margin-top:0;white-space:nowrap}
+  .stamp{position:absolute;top:22px;right:26px;transform:rotate(10deg);border:3px double #c0453f;color:#c0453f;font-family:"Courier New",monospace;font-weight:bold;letter-spacing:.3em;font-size:1rem;padding:6px 16px;opacity:.9;background:rgba(192,69,63,.07)}
+  @media (max-width:700px){.dossier{grid-template-columns:1fr;padding:30px 24px}.stamp{position:static;display:inline-block;justify-self:start;transform:rotate(-4deg);margin-bottom:14px;font-size:.85rem}}
   .news{background:linear-gradient(180deg,var(--ink2),var(--ink));text-align:center}
   .news p{max-width:600px;margin:0 auto;color:var(--muted)}
   .about{display:grid;grid-template-columns:1fr;gap:18px}
@@ -128,6 +135,15 @@ ml('account', '2000415');
       <span class="status soon">In Planung</span>
     </div>
   </div>
+  <div class="dossier">
+    <div class="stamp">VERTRAULICH</div>
+    <div>
+      <div class="kicker">Exklusiv für Crowe-Leser</div>
+      <h3>Interne Akte: Clara</h3>
+      <p>Ein Dokument ausserhalb der offiziellen Berichte – zusammengetragen aus Beobachtungen, Randnotizen und privaten Vermerken. Sie erhalten es kostenlos, wenn Sie sich für die <em>Internen Notizen</em> von Inspector Crowe eintragen.</p>
+    </div>
+    <a class="btn solid" href="/crowe/">Akte anfordern →</a>
+  </div>
 </div></section>
 
 <section id="tagverstummt"><div class="wrap">
@@ -174,7 +190,6 @@ ml('account', '2000415');
   <h2>Zwischen den Zeilen</h2>
   <p>Mein Newsletter: Neuigkeiten zu kommenden Fällen, Einblicke in die Schreibwerkstatt und Texte, die es nur für Abonnenten gibt. Jederzeit kündbar.</p>
   <div class="ml-embedded" data-form="iGxwuJ" style="max-width:520px;margin:30px auto 0"></div>
-  <p style="margin-top:28px;font-size:.95rem">Für Leser von Inspector Crowe gibt es zusätzlich die <a href="/crowe/">Internen Notizen</a> – mit der exklusiven Akte „Clara“ als Willkommensgeschenk.</p>
 </div></section>
 
 <section id="ueber"><div class="wrap about">
