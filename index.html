@@ -5,6 +5,33 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Wolfgang Ruetz – Autor · The Crowe Files</title>
 <meta name="description" content="Wolfgang Ruetz, Schweizer Autor in der Karibik. The Crowe Files: Christie trifft Poe – klassische Whodunits voller Atmosphäre.">
+<link rel="canonical" href="https://wolfgangruetz.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Wolfgang Ruetz – Autor">
+<meta property="og:title" content="Wolfgang Ruetz – The Crowe Files · Christie trifft Poe">
+<meta property="og:description" content="Klassische Whodunits voller Atmosphäre. Neu: «Mord in Ashcombe Manor» – überarbeitete Neuauflage.">
+<meta property="og:url" content="https://wolfgangruetz.github.io/">
+<meta property="og:image" content="https://wolfgangruetz.github.io/cover-ashcombe.webp">
+<meta property="og:image:width" content="400">
+<meta property="og:image:height" content="600">
+<meta property="og:locale" content="de_DE">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Wolfgang Ruetz – The Crowe Files">
+<meta name="twitter:description" content="Christie trifft Poe: klassische Whodunits voller Atmosphäre.">
+<meta name="twitter:image" content="https://wolfgangruetz.github.io/cover-ashcombe.webp">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+ {"@type":"Person","@id":"https://wolfgangruetz.github.io/#autor","name":"Wolfgang Ruetz","jobTitle":"Autor","nationality":"Schweiz","url":"https://wolfgangruetz.github.io/",
+   "sameAs":["https://www.amazon.com/author/wolfgangruetz","https://www.facebook.com/profile.php?id=61585536904392"]},
+ {"@type":"BookSeries","@id":"https://wolfgangruetz.github.io/#crowe","name":"The Crowe Files","author":{"@id":"https://wolfgangruetz.github.io/#autor"},"inLanguage":"de","genre":"Kriminalroman",
+   "hasPart":[
+    {"@type":"Book","name":"Mord in Ashcombe Manor","position":1,"author":{"@id":"https://wolfgangruetz.github.io/#autor"},"inLanguage":"de","bookFormat":"https://schema.org/EBook","url":"https://www.amazon.de/dp/B0HVXZ6X4Y","image":"https://wolfgangruetz.github.io/cover-ashcombe.webp"},
+    {"@type":"Book","name":"Die Schatten von St. Aurelius","position":2,"author":{"@id":"https://wolfgangruetz.github.io/#autor"},"inLanguage":"de","bookFormat":"https://schema.org/EBook","url":"https://www.amazon.de/dp/B0G5LR7D9V","image":"https://wolfgangruetz.github.io/cover-aurelius.webp"}
+   ]}
+]}
+</script>
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<script>if(!matchMedia('(prefers-reduced-motion: reduce)').matches){document.documentElement.classList.add('fx');setTimeout(function(){document.documentElement.classList.remove('fx')},3000)}</script>
 <style>
   :root{
     --ink:#14121a; --ink2:#1d1a25; --line:#3a3346;
@@ -70,18 +97,40 @@
   .about p{max-width:720px}
   footer{border-top:1px solid var(--line);padding:40px 0 60px;color:var(--muted);font-size:.85rem;text-align:center}
   footer a{color:var(--muted);margin:0 10px}
-  @media (max-width:640px){nav ul{display:none} header.hero{padding:80px 0 60px} section{padding:60px 0}}
+  .skip{position:absolute;left:-9999px;top:0;background:var(--gold);color:var(--ink);padding:10px 16px;z-index:20;text-decoration:none}
+  .skip:focus{left:12px;top:12px}
+  section,header.hero{scroll-margin-top:60px}
+  a:focus-visible,button:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+  .menu-btn{display:none;background:none;border:1px solid var(--line);color:var(--parchment);width:44px;height:40px;cursor:pointer;align-items:center;justify-content:center}
+  .menu-btn span,.menu-btn span::before,.menu-btn span::after{display:block;width:20px;height:2px;background:currentColor;position:relative;transition:transform .25s,background .25s}
+  .menu-btn span::before,.menu-btn span::after{content:"";position:absolute;left:0}
+  .menu-btn span::before{top:-6px}.menu-btn span::after{top:6px}
+  nav.open .menu-btn span{background:transparent}
+  nav.open .menu-btn span::before{transform:translateY(6px) rotate(45deg)}
+  nav.open .menu-btn span::after{transform:translateY(-6px) rotate(-45deg)}
+  .file{transition:border-color .3s,box-shadow .3s,transform .3s}
+  .file:hover{border-color:rgba(201,164,92,.6);box-shadow:0 14px 40px rgba(0,0,0,.45);transform:translateY(-4px)}
+  .file a.notify{display:block;margin-top:6px;font-size:.85rem;color:var(--gold)}
+  html.lenis,html.lenis body{height:auto}
+  .lenis.lenis-smooth{scroll-behavior:auto!important}
+  .fx .hero .kicker,.fx #hero-title,.fx .hero .lead,.fx .hero .btn{visibility:hidden}
+  @media (prefers-reduced-motion:reduce){*{transition:none!important}html{scroll-behavior:auto}}
+  @media (max-width:640px){.menu-btn{display:inline-flex} nav ul{display:none;position:absolute;top:60px;left:0;right:0;flex-direction:column;gap:0;background:rgba(20,18,26,.98);border-bottom:1px solid var(--line);padding:6px 0} nav.open ul{display:flex} nav ul a{display:block;padding:14px 24px;font-size:1.05rem;color:var(--parchment)} header.hero{padding:80px 0 60px} section{padding:60px 0}}
 </style>
 <script>
-(function(w,d,e,u,f,l,n){w[f]=w[f]||function(){(w[f].q=w[f].q||[]).push(arguments);},l=d.createElement(e),l.async=1,l.src=u,n=d.getElementsByTagName(e)[0],n.parentNode.insertBefore(l,n);})(window,document,'script','https://assets.mailerlite.com/js/universal.js','ml');
+/* MailerLite erst laden, wenn der Newsletter-Bereich näher kommt (spart Ladezeit) */
+window.ml=window.ml||function(){(window.ml.q=window.ml.q||[]).push(arguments);};
 ml('account', '2000415');
+window.__loadML=function(){if(window.__mlLoaded)return;window.__mlLoaded=1;var s=document.createElement('script');s.async=1;s.src='https://assets.mailerlite.com/js/universal.js';document.head.appendChild(s);};
 </script>
 </head>
 <body>
+<a class="skip" href="#inhalt">Zum Inhalt springen</a>
 
-<nav><div class="wrap">
+<nav aria-label="Hauptnavigation"><div class="wrap">
   <a class="brand" href="#">Wolfgang Ruetz</a>
-  <ul>
+  <button class="menu-btn" aria-label="Menü öffnen" aria-expanded="false" aria-controls="menu"><span></span></button>
+  <ul id="menu">
     <li><a href="#crowe">The Crowe Files</a></li>
     <li><a href="#tagverstummt">Gutenachtgeschichten</a></li>
     <li><a href="#buecher">Weitere Bücher</a></li>
@@ -90,9 +139,10 @@ ml('account', '2000415');
   </ul>
 </div></nav>
 
+<main id="inhalt">
 <header class="hero"><div class="wrap">
   <div class="kicker">The Crowe Files</div>
-  <h1>Christie trifft Poe.</h1>
+  <h1 id="hero-title">Christie trifft Poe.</h1>
   <p class="lead">Klassische Whodunits in alten Herrenhäusern, einsamen Klöstern und vergessenen Gasthöfen – erzählt mit der Dunkelheit eines Poe. Der Leser soll riechen können, wie etwas aussieht.</p>
   <a class="btn solid" href="https://www.amazon.de/dp/B0HVXZ6X4Y" target="_blank" rel="noopener">Band 1 entdecken</a>
 </div></header>
@@ -122,6 +172,7 @@ ml('account', '2000415');
       <h3>Das Zimmer im Brynwood Inn</h3>
       <p>Ein abgelegener Gasthof in den walisischen Hügeln. Nebel, der jede Bewegung verschluckt – und eine Wahrheit hinter einer Tür.</p>
       <span class="status soon">In Arbeit</span>
+      <a class="notify" href="/crowe/">Bei Erscheinen benachrichtigen →</a>
     </div>
     <div class="file">
       <img class="cover" src="cover-glenerran.webp" alt="Buchcover: Der Tote von Glen Erran" loading="lazy" width="400" height="600">
@@ -172,6 +223,7 @@ ml('account', '2000415');
       <div class="no">Band 2</div>
       <h3>31 Geschichten für 31 Abende</h3>
       <span class="status soon">In Arbeit</span>
+      <a class="notify" href="#newsletter">Bei Erscheinen benachrichtigen →</a>
     </div>
     <div class="file">
       <img class="cover" src="cover-tagverstummt3.webp" alt="Buchcover: Wenn der Tag verstummt, Band 3" loading="lazy" width="400" height="600">
@@ -211,9 +263,10 @@ ml('account', '2000415');
   <p>Fragen, Gedanken zu einem Fall oder einfach ein Gruss? Schreib mir: <a href="mailto:kontakt.wolfgangruetz@gmail.com">kontakt.wolfgangruetz@gmail.com</a></p>
   <div class="social"><a href="https://www.facebook.com/profile.php?id=61585536904392" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 22v-8h2.7l.4-3.2h-3.1V8.8c0-.9.3-1.5 1.6-1.5h1.7V4.4c-.3 0-1.3-.1-2.5-.1-2.4 0-4.1 1.5-4.1 4.2v2.3H7.5V14h2.7v8h3.3z"/></svg>Wolfgang Ruetz – Autor</a></div>
 </div></section>
+</main>
 
 <footer><div class="wrap">
-  <p>© 2026 Wolfgang Ruetz · Diese Website wird gerade neu aufgebaut.</p>
+  <p>© 2026 Wolfgang Ruetz · The Crowe Files</p>
   <p style="margin-top:10px">
     <a href="https://www.amazon.com/author/wolfgangruetz" target="_blank" rel="noopener">Amazon</a>
     <a href="https://www.facebook.com/profile.php?id=61585536904392" target="_blank" rel="noopener">Facebook</a>
@@ -222,5 +275,97 @@ ml('account', '2000415');
   </p>
 </div></footer>
 
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/gsap.min.js" integrity="sha384-3vCAhD+a3BOliP3QqjQINn6ZWiZxoqu0WFxX5ZQZgqekDZuSb1mJBrrLMmu94H8f" crossorigin="anonymous" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/ScrollTrigger.min.js" integrity="sha384-H2WL1iy/jKQQ7MTHU2hskZKNHTYWWD/KgKE1vCNnaWY8An2ESTh23KN/fTp8XS3j" crossorigin="anonymous" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/SplitText.min.js" integrity="sha384-e98MX/fxZrUXA/6T+aCptryLfHgR2FpEmWxDbbPloHT0Qg79dEXKdLJ/iwD2lzxs" crossorigin="anonymous" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.3.30/dist/lenis.min.js" integrity="sha384-z+kih++H4MusvnV4RVSUxpzFn/GVoeNl+dnM4RUkmy8lIBvvB4E1q9sINYhS9Bcj" crossorigin="anonymous" defer></script>
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+/* Wolfgang Ruetz – Effekte: Lenis (weiches Scrollen) + GSAP (Scroll-Animationen) */
+(function () {
+  var nav = document.querySelector('nav'), btn = document.querySelector('.menu-btn');
+  // Handy-Menü
+  if (btn) {
+    btn.addEventListener('click', function () {
+      var open = nav.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      btn.setAttribute('aria-label', open ? 'Menü schliessen' : 'Menü öffnen');
+    });
+    nav.querySelectorAll('ul a').forEach(function (a) {
+      a.addEventListener('click', function () { nav.classList.remove('open'); btn.setAttribute('aria-expanded', 'false'); });
+    });
+  }
+  // MailerLite erst laden, wenn der Newsletter in Reichweite ist
+  var news = document.getElementById('newsletter');
+  if (news && 'IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function (e) { if (e[0].isIntersecting) { window.__loadML(); io.disconnect(); } }, { rootMargin: '800px 0px' });
+    io.observe(news);
+  } else if (window.__loadML) { window.__loadML(); }
+
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (reduce || !window.gsap) return;
+
+  gsap.registerPlugin(ScrollTrigger, SplitText);
+
+  // 1) Weiches Scrollen
+  if (window.Lenis) {
+    var lenis = new Lenis({ duration: 1.15, smoothWheel: true });
+    lenis.on('scroll', ScrollTrigger.update);
+    gsap.ticker.add(function (t) { lenis.raf(t * 1000); });
+    gsap.ticker.lagSmoothing(0);
+    document.querySelectorAll('a[href^="#"]').forEach(function (a) {
+      a.addEventListener('click', function (ev) {
+        var id = a.getAttribute('href');
+        var el = id === '#' ? 0 : document.querySelector(id);
+        if (el === null) return;
+        ev.preventDefault();
+        lenis.scrollTo(el, { offset: id === '#' ? 0 : -60 });
+      });
+    });
+  }
+
+  // 2) Titel: Buchstaben tauchen aus dem Nebel auf
+  document.fonts.ready.then(function () {
+    var split = SplitText.create('#hero-title', { type: 'chars,words' });
+    gsap.set('.hero .kicker, #hero-title, .hero .lead, .hero .btn', { visibility: 'visible' });
+    document.documentElement.classList.remove('fx');
+    var tl = gsap.timeline({ defaults: { ease: 'power3.out' } });
+    tl.from('.hero .kicker', { opacity: 0, letterSpacing: '0.8em', duration: 1.4 })
+      .from(split.chars, { opacity: 0, filter: 'blur(10px)', y: 18, duration: 1.1, stagger: 0.045 }, '-=0.9')
+      .from('.hero .lead', { opacity: 0, y: 14, duration: 1 }, '-=0.5')
+      .from('.hero .btn', { opacity: 0, y: 10, duration: 0.8 }, '-=0.6');
+  });
+
+  // 3) Akten-Karten: werden nacheinander auf den Tisch gelegt
+  gsap.utils.toArray('.files').forEach(function (grid) {
+    var cards = grid.querySelectorAll('.file');
+    gsap.set(cards, { transformOrigin: '50% 100%' });
+    gsap.from(cards, {
+      scrollTrigger: { trigger: grid, start: 'top 82%', once: true },
+      opacity: 0, y: 70, rotation: function (i) { return [-3, 2, -1.5, 2.5, -2, 1.5][i % 6]; },
+      duration: 1, ease: 'power3.out', stagger: 0.13, clearProps: 'transform,opacity'
+    });
+  });
+
+  // Überschriften und Texte sanft einblenden
+  gsap.utils.toArray('section h2, section .sub, .books li, .about p').forEach(function (el) {
+    gsap.from(el, { scrollTrigger: { trigger: el, start: 'top 90%', once: true }, opacity: 0, y: 24, duration: 0.9, ease: 'power2.out' });
+  });
+
+  // 4) Stempel «VERTRAULICH» knallt auf die Akte
+  var stamp = document.querySelector('.stamp'), dossier = document.querySelector('.dossier');
+  if (stamp && dossier) {
+    var mobile = window.matchMedia('(max-width:700px)').matches;
+    var tl2 = gsap.timeline({ scrollTrigger: { trigger: dossier, start: 'top 70%', once: true } });
+    tl2.from(dossier, { opacity: 0, y: 40, duration: 0.9, ease: 'power2.out' })
+       .fromTo(stamp, { scale: 2.6, opacity: 0, rotation: mobile ? -18 : 28 },
+                      { scale: 1, opacity: 0.9, rotation: mobile ? -4 : 10, duration: 0.32, ease: 'power4.in' }, '+=0.15')
+       .to(dossier, { x: 4, duration: 0.05, repeat: 3, yoyo: true, ease: 'none' })
+       .set(dossier, { x: 0 });
+  }
+})();
+
+});
+</script>
 </body>
 </html>
