@@ -11,18 +11,18 @@
 <meta property="og:title" content="Wolfgang Ruetz – The Crowe Files · Christie trifft Poe">
 <meta property="og:description" content="Klassische Whodunits voller Atmosphäre. Neu: «Mord in Ashcombe Manor» – überarbeitete Neuauflage.">
 <meta property="og:url" content="https://wolfgang-ruetz.de/">
-<meta property="og:image" content="https://wolfgang-ruetz.de/cover-ashcombe.webp">
-<meta property="og:image:width" content="400">
-<meta property="og:image:height" content="600">
+<meta property="og:image" content="https://wolfgang-ruetz.de/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
 <meta property="og:locale" content="de_DE">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Wolfgang Ruetz – The Crowe Files">
 <meta name="twitter:description" content="Christie trifft Poe: klassische Whodunits voller Atmosphäre.">
-<meta name="twitter:image" content="https://wolfgang-ruetz.de/cover-ashcombe.webp">
+<meta name="twitter:image" content="https://wolfgang-ruetz.de/og-image.jpg">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
- {"@type":"Person","@id":"https://wolfgang-ruetz.de/#autor","name":"Wolfgang Ruetz","jobTitle":"Autor","nationality":"Schweiz","url":"https://wolfgang-ruetz.de/",
-   "sameAs":["https://www.amazon.com/author/wolfgangruetz","https://www.facebook.com/profile.php?id=61585536904392","https://www.instagram.com/wolfgangruetzautor/","https://www.tiktok.com/@w..ruetz","https://www.youtube.com/@WolfgangRuetz-Autor"]},
+ {"@type":"Person","@id":"https://wolfgang-ruetz.de/#autor","name":"Wolfgang Ruetz","jobTitle":"Autor","image":"https://wolfgang-ruetz.de/autor.webp","nationality":"Schweiz","url":"https://wolfgang-ruetz.de/",
+   "sameAs":["https://www.amazon.com/author/wolfgangruetz","https://www.facebook.com/profile.php?id=61585536904392","https://www.instagram.com/wolfgangruetzautor/","https://www.tiktok.com/@w..ruetz","https://www.youtube.com/@WolfgangRuetz-Autor","https://www.lovelybooks.de/autor/Wolfgang-Ruetz/","https://bucharena.org/autor/wolfgang-ruetz"]},
  {"@type":"BookSeries","@id":"https://wolfgang-ruetz.de/#crowe","name":"The Crowe Files","author":{"@id":"https://wolfgang-ruetz.de/#autor"},"inLanguage":"de","genre":"Kriminalroman",
    "hasPart":[
     {"@type":"Book","name":"Mord in Ashcombe Manor","position":1,"author":{"@id":"https://wolfgang-ruetz.de/#autor"},"inLanguage":"de","bookFormat":"https://schema.org/EBook","url":"https://www.amazon.de/dp/B0HVXZ6X4Y","image":"https://wolfgang-ruetz.de/cover-ashcombe.webp"},
@@ -93,7 +93,12 @@
   .social svg{width:18px;height:18px;fill:currentColor}
   .news{background:linear-gradient(180deg,var(--ink2),var(--ink));text-align:center}
   .news p{max-width:600px;margin:0 auto;color:var(--muted)}
-  .about{display:grid;grid-template-columns:1fr;gap:18px}
+  .about{display:flow-root}
+  .about h2{margin-bottom:24px}
+  .about p{margin-bottom:18px}
+  .about .social{clear:both;padding-top:8px}
+  .portrait{float:right;width:230px;height:230px;border-radius:50%;object-fit:cover;margin:4px 8px 20px 40px;border:2px solid var(--gold);box-shadow:0 0 0 6px var(--ink),0 0 0 7px rgba(201,164,92,.35)}
+  @media (max-width:640px){.portrait{float:none;display:block;width:170px;height:170px;margin:0 auto 22px}}
   .about p{max-width:720px}
   footer{border-top:1px solid var(--line);padding:40px 0 60px;color:var(--muted);font-size:.85rem;text-align:center}
   footer a{color:var(--muted);margin:0 10px}
@@ -259,6 +264,7 @@ window.__loadML=function(){if(window.__mlLoaded)return;window.__mlLoaded=1;var s
 
 <section id="ueber"><div class="wrap about">
   <h2>Über mich</h2>
+  <img class="portrait" src="autor.webp" alt="Porträt von Wolfgang Ruetz am Schreibtisch mit Feder" width="600" height="600" loading="lazy">
   <p>Ich bin Schweizer Autor und lebe in der Karibik, wo warme Nächte und schwere Regenschauer die Welt in ein flüsterndes Bühnenbild verwandeln. Leguane und Papageien leisten mir beim Schreiben Gesellschaft.</p>
   <p>Ich schreibe über alte Häuser, verschüttete Wahrheiten und Menschen, deren Leben mehr Rätsel tragen, als man ihnen ansieht – mal als Krimi, mal als Märchen, mal als Dystopie.</p>
   <p>Fragen, Gedanken zu einem Fall oder einfach ein Gruss? Schreib mir: <a href="mailto:kontakt.wolfgangruetz@gmail.com">kontakt.wolfgangruetz@gmail.com</a></p>
@@ -274,6 +280,8 @@ window.__loadML=function(){if(window.__mlLoaded)return;window.__mlLoaded=1;var s
     <a href="https://www.instagram.com/wolfgangruetzautor/" target="_blank" rel="noopener">Instagram</a>
     <a href="https://www.tiktok.com/@w..ruetz" target="_blank" rel="noopener">TikTok</a>
     <a href="https://www.youtube.com/@WolfgangRuetz-Autor" target="_blank" rel="noopener">YouTube</a>
+    <a href="https://www.lovelybooks.de/autor/Wolfgang-Ruetz/" target="_blank" rel="noopener">LovelyBooks</a>
+    <a href="https://bucharena.org/autor/wolfgang-ruetz" target="_blank" rel="noopener">Bucharena</a>
     <a href="#newsletter">Newsletter</a>
     <a href="mailto:kontakt.wolfgangruetz@gmail.com">Kontakt</a>
   </p>
