@@ -87,6 +87,33 @@
   .dossier .btn{margin-top:0;white-space:nowrap}
   .stamp{position:absolute;top:22px;right:26px;transform:rotate(10deg);border:3px double #c0453f;color:#c0453f;font-family:"Courier New",monospace;font-weight:bold;letter-spacing:.3em;font-size:1rem;padding:6px 16px;opacity:.9;background:rgba(192,69,63,.07)}
   @media (max-width:700px){.dossier{grid-template-columns:1fr;padding:30px 24px}.stamp{position:static;display:inline-block;justify-self:start;transform:rotate(-4deg);margin-bottom:14px;font-size:.85rem}}
+
+  .vault{grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:40px;padding:34px;align-items:center}
+  .vault .photo{position:relative;margin:0}
+  .vault .photo img{display:block;width:100%;height:auto;border:1px solid var(--line);box-shadow:0 18px 40px rgba(0,0,0,.55)}
+  .vault .photo figcaption{margin-top:10px;font-size:.82rem;color:var(--muted);font-style:italic}
+  .vault h3{font-size:2.1rem;line-height:1.15}
+  .vault ul{list-style:none;margin:18px 0 24px;padding:0}
+  .vault li{position:relative;padding:7px 0 7px 30px;color:var(--parchment);border-bottom:1px dotted var(--line);font-size:1rem}
+  .vault li:before{content:"";position:absolute;left:4px;top:15px;width:12px;height:12px;border:1px solid var(--gold);transform:rotate(45deg)}
+  .vault li em{color:var(--gold);font-style:normal}
+  .vault .acts{display:flex;flex-wrap:wrap;gap:18px;align-items:center}
+  .vault .acts a.peek{font-size:.95rem}
+  .vault .photo .stamp,.vault .photo .stamp{position:absolute;display:block;top:-16px;left:-12px;right:auto;transform:rotate(-7deg);background:rgba(20,18,26,.88);z-index:2;margin:0}
+  @media (max-width:800px){.vault{grid-template-columns:1fr;padding:22px}.vault h3{font-size:1.7rem}}
+
+  .free{color:var(--gold);font-weight:bold}
+  .shelf{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:40px;align-items:center;text-decoration:none;color:inherit}
+  .shelf-covers{display:flex;justify-content:center;padding:20px 0}
+  .shelf-covers img{width:96px;height:auto;margin-left:-34px;border:1px solid var(--line);box-shadow:0 10px 24px rgba(0,0,0,.55);transition:transform .35s ease}
+  .shelf-covers img:first-child{margin-left:0}
+  .shelf-covers img:nth-child(odd){transform:rotate(-3deg)}
+  .shelf-covers img:nth-child(even){transform:rotate(3deg) translateY(6px)}
+  .shelf:hover .shelf-covers img{transform:translateY(-8px)}
+  .shelf .kicker{text-align:left}
+  .shelf .sub{margin-bottom:22px}
+  .shelf:hover .btn{background:rgba(201,164,92,.15)}
+  @media (max-width:800px){.shelf{grid-template-columns:1fr;gap:10px}.shelf-covers img{width:70px;margin-left:-28px}}
   .hint{margin-top:14px;font-size:1rem;color:var(--parchment)}
   .hint strong{color:var(--gold);font-weight:normal}
   .news .hint{margin-top:14px}
@@ -154,8 +181,8 @@ window.__loadML=function(){if(window.__mlLoaded)return;window.__mlLoaded=1;var s
   <h1 id="hero-title">Christie trifft Poe.</h1>
   <p class="lead">Klassische Whodunits in alten Herrenhäusern, einsamen Klöstern und vergessenen Gasthöfen – erzählt mit der Dunkelheit eines Poe. Der Leser soll riechen können, wie etwas aussieht.</p>
   <div class="cta"><a class="btn solid" href="https://www.amazon.de/dp/B0HVXZ6X4Y" target="_blank" rel="noopener">Band 1 entdecken</a>
-  <a class="btn" href="/crowe/">Gratis: Die Akte Clara →</a></div>
-  <p class="cta-note">Vertrauliche Unterlagen zu Inspector Crowe – kostenlos per E-Mail.</p>
+  <a class="btn" href="/kiste/"><strong class="free">Gratis:</strong> Die Kiste aus Bloomsbury →</a></div>
+  <p class="cta-note">Wie die Crowe-Fälle zu mir kamen – und die vertrauliche Akte Clara. Kostenlos per E-Mail.</p>
 </div></header>
 
 <section id="crowe"><div class="wrap">
@@ -210,15 +237,27 @@ window.__loadML=function(){if(window.__mlLoaded)return;window.__mlLoaded=1;var s
       <span class="status soon">In Planung</span>
     </div>
   </div>
-  <div class="dossier">
-    <div class="stamp">VERTRAULICH</div>
+  <div class="dossier vault" id="geheimfach">
+    <figure class="photo">
+      <div class="stamp">VERTRAULICH</div>
+      <img src="kiste-bloomsbury.webp" alt="Eine alte Holzkiste voller Papiere, Bücher und einer Pfeife" width="960" height="720" loading="lazy">
+      <figcaption>Die Kiste, wie sie bei mir ankam.</figcaption>
+    </figure>
     <div>
-      <div class="kicker">Exklusiv für Crowe-Leser</div>
-      <h3>Interne Akte: Clara</h3>
-      <p>Ein Dokument ausserhalb der offiziellen Berichte – zusammengetragen aus Beobachtungen, Randnotizen und privaten Vermerken. Sie erhalten es kostenlos, wenn Sie sich für die <em>Internen Notizen</em> von Inspector Crowe eintragen.</p>
+      <div class="kicker">Nur für Leser der Internen Notizen</div>
+      <h3>Wie Inspector Crowe zu mir kam.</h3>
+      <p>Eine Holzkiste aus London, achtzig Jahre im Keller vergessen. Darin Berichte, Zeitungsausschnitte, eine Pfeife – und immer wieder zwei Initialen: A.&nbsp;C.</p>
+      <ul>
+        <li><em>Die Kiste aus Bloomsbury</em> – die ganze Geschichte, wie Crowe zu mir kam</li>
+        <li><em>Interne Akte: Clara</em> – Teil I und II, Blätter, die Crowe nie gesehen hat</li>
+        <li>Als Erste erfahren, wann File No. 3 erscheint</li>
+      </ul>
+      <div class="acts">
+        <a class="btn solid" href="/crowe/">Kostenlos freischalten →</a>
+        <a class="peek" href="/kiste/">Erst hineinschnuppern →</a>
+      </div>
       <p class="hint">Keine Bestätigungs-E-Mail erhalten? Bitte im <strong>Spam-Ordner</strong> nachsehen.</p>
     </div>
-    <a class="btn solid" href="/crowe/">Akte anfordern →</a>
   </div>
 </div></section>
 
@@ -249,18 +288,15 @@ window.__loadML=function(){if(window.__mlLoaded)return;window.__mlLoaded=1;var s
 </div></section>
 
 <section id="buecher"><div class="wrap">
-  <h2>Weitere Bücher</h2>
-  <p class="sub">Meine Geschichten kennen keine Genre-Grenzen.</p>
-  <ul class="books">
-    <li><a href="https://www.amazon.de/dp/B0GXLCMTGQ" target="_blank" rel="noopener">Der Geschmack von Regen</a><span>Literarischer Dystopie-Thriller</span></li>
-    <li><a href="https://amzn.eu/d/egFgPwj" target="_blank" rel="noopener">Elysium Null</a><span>Roman</span></li>
-    <li>Der Geschmack von Regen &amp; Elysium Null<span>Zwei Romane in einem Band</span></li>
-    <li><a href="https://amzn.eu/d/gTz0TpR" target="_blank" rel="noopener">Von Drachen, Uhren und Wunderdingen</a><span>13 Märchen für Jung und Alt</span></li>
-    <li><a href="https://www.amazon.de/dp/B0GCVDSL1J" target="_blank" rel="noopener">39 Minuten</a><span>Als die Welt den Atem anhielt</span></li>
-    <li><a href="https://amzn.eu/d/3L1cFWU" target="_blank" rel="noopener">Philosophie, die keine ist</a><span>und andere Trostpflaster für gelangweilte Existenzen</span></li>
-    <li><a href="https://amzn.eu/d/2TBULi1" target="_blank" rel="noopener">Der König der Möwen</a><span>Eine respektlose Parodie</span></li>
-  </ul>
-  <p style="margin-top:30px"><a href="https://www.amazon.com/author/wolfgangruetz" target="_blank" rel="noopener">Alle Bücher auf meiner Amazon-Autorenseite →</a></p>
+  <a class="shelf" href="/buecher/">
+    <div class="shelf-covers"><img src="cover-regen.webp" alt="" width="400" height="600" loading="lazy"><img src="cover-elysium.webp" alt="" width="400" height="600" loading="lazy"><img src="cover-39minuten.webp" alt="" width="400" height="600" loading="lazy"><img src="cover-maerchen.webp" alt="" width="400" height="600" loading="lazy"><img src="cover-philosophie.webp" alt="" width="400" height="600" loading="lazy"><img src="cover-moewen.webp" alt="" width="400" height="600" loading="lazy"><img src="cover-sammelband.webp" alt="" width="400" height="600" loading="lazy"></div>
+    <div class="shelf-text">
+      <div class="kicker">Jenseits von Crowe</div>
+      <h2>Weitere Bücher</h2>
+      <p class="sub">Dystopie, Satire, Märchen – meine Geschichten kennen keine Genre-Grenzen.</p>
+      <span class="btn">Alle Bücher ansehen →</span>
+    </div>
+  </a>
 </div></section>
 
 <section id="newsletter" class="news"><div class="wrap">
@@ -383,8 +419,8 @@ document.addEventListener('DOMContentLoaded', function () {
     var mobile = window.matchMedia('(max-width:700px)').matches;
     var tl2 = gsap.timeline({ scrollTrigger: { trigger: dossier, start: 'top 70%', once: true } });
     tl2.from(dossier, { opacity: 0, y: 40, duration: 0.9, ease: 'power2.out' })
-       .fromTo(stamp, { scale: 2.6, opacity: 0, rotation: mobile ? -18 : 28 },
-                      { scale: 1, opacity: 0.9, rotation: mobile ? -4 : 10, duration: 0.32, ease: 'power4.in' }, '+=0.15')
+       .fromTo(stamp, { scale: 2.6, opacity: 0, rotation: -28 },
+                      { scale: 1, opacity: 0.9, rotation: -7, duration: 0.32, ease: 'power4.in' }, '+=0.15')
        .to(dossier, { x: 4, duration: 0.05, repeat: 3, yoyo: true, ease: 'none' })
        .set(dossier, { x: 0 });
   }
